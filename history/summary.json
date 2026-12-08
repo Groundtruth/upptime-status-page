@@ -112,17 +112,17 @@
     "url": "https://songbird.groundtruth.co.nz/",
     "icon": "https://icons.duckduckgo.com/ip3/songbird.groundtruth.co.nz.ico",
     "slug": "songbird-groundtruth-co-nz",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1021,
-    "timeDay": 707,
-    "timeWeek": 706,
-    "timeMonth": 753,
-    "timeYear": 971,
+    "time": 1020,
+    "timeDay": 479,
+    "timeWeek": 649,
+    "timeMonth": 739,
+    "timeYear": 970,
     "dailyMinutesDown": {}
   }
 ]
